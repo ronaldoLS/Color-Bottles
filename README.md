@@ -21,3 +21,7 @@ I built this prototype while studying Unity Learn’s Junior Programmer pathway.
 ## Open in Unity
 
 Add the cloned repository root to Unity Hub using **Unity 6000.4.6f1**. Let Unity restore the [packages](Packages/manifest.json), including URP 17.4.0 and Input System 1.19.0. [DOTween](Assets/Plugins/Demigiant/DOTween/readme.txt) is already included. Open the [Menu scene](Assets/Scenes/Menu.unity) and enter Play Mode. Use a mouse for the desktop or browser build.
+
+## Media
+
+[Watch the gameplay clip](https://www.youtube.com/watch?v=zJWEgvL1z9c) · [View a gameplay screenshot](https://github.com/ronaldoLS/rs-studio/blob/main/public/images/unity-vr/guess_the_order/img1_guess_the_order.jpg).
